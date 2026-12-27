@@ -26,6 +26,8 @@ The swimmer is a procedural articulated 3D model rendered with perspective proje
 
 Projects: AiSwimmingAnalyzer, Blend Studio website and internal platform, a furniture retail CRM (quotes, pipeline, orders, Brevo, Meta leads and WhatsApp automation), AriaAi (Stripe payments and internal management platform), and ABC Tool. The Harley-Davidson project is excluded.
 
+Publications / Preprints: *Giant-Tour Constraint Programming, Shortest-Path Domain Filtering, and Hybrid CP-LNS for Autonomous Dial-a-Ride Routing* (Zenodo, DOI `10.5281/zenodo.25685588`, December 2026), with key metrics, expandable abstract, PDF download, and BibTeX copy action.
+
 Profile photo supplied by Lorenzo; Blend logo supplied by URL. Technology logos are saved locally from Simple Icons. Brand names and logos belong to their respective owners.
 
 Additional technology logos use Devicon (C, C#, Java and .NET Core); SQL uses a generic database glyph. TypeScript remains included once. Two bilingual full-screen dividers add fluorescent orbital lights, animated beams, particles and scroll-linked parallax. Intersection observers pause offscreen animations; mobile uses fewer effects, and reduced-motion preferences show a static composition.
